@@ -13,8 +13,9 @@ export function WebAPIs() {
       title="Web APIs"
       titleColor="text-amber-glow"
       className="flex flex-col h-full"
+      compact
     >
-      <div className="flex-1 overflow-y-auto space-y-1.5 min-h-0">
+      <div className="overflow-y-hidden overflow-x-hidden space-y-1.5 min-h-0 flex-1">
         <AnimatePresence mode="popLayout">
           {apis.length === 0 ? (
             <motion.div
@@ -50,7 +51,7 @@ export function WebAPIs() {
                 {api.delay !== undefined && (
                   <div className="mt-1 h-1 bg-white/5 rounded-full overflow-hidden">
                     <motion.div
-                      className="h-full bg-gradient-to-r from-amber to-amber-glow rounded-full"
+                      className="h-full bg-linear-to-r from-amber to-amber-glow rounded-full"
                       initial={{ width: "0%" }}
                       animate={{ width: "100%" }}
                       transition={{ duration: 1.5, ease: "easeInOut" }}

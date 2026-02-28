@@ -13,6 +13,7 @@ export function CallStack() {
       title="Call Stack"
       titleColor="text-accent-glow"
       className="flex flex-col h-full"
+      compact
     >
       <div className="flex-1 overflow-y-auto space-y-1.5 min-h-0">
         <AnimatePresence mode="popLayout">
@@ -42,8 +43,7 @@ export function CallStack() {
                 }}
                 className={`rounded-lg border px-2.5 py-1.5 ${
                   i === 0
-                    ? "bg-accent/10 border-accent/30 shadow-sm shadow-accent/10"
-                    : "bg-white/[0.02] border-white/5"
+                    ? "bg-accent/10 border-accent/30 shadow-sm shadow-accent/10" : "bg-white/2 border-white/5"
                 }`}
               >
                 <div className="flex items-center justify-between">

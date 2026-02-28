@@ -14,7 +14,7 @@ export function ExecutionContext() {
 
   return (
     <GlassPanel title="Variables" titleColor="text-cyan-glow" compact>
-      <div className="min-h-[28px] max-h-[100px] overflow-y-auto">
+      <div className="min-h-7 max-h-25 overflow-y-auto">
         {entries.length === 0 ? (
           <div className="text-[10px] text-gray-600 italic text-center py-1">
             No variables

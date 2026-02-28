@@ -62,7 +62,7 @@ export function VisualizationPanel() {
   }
 
   return (
-    <div className="flex flex-col gap-2 h-full overflow-y-auto p-1">
+    <div className="flex flex-1 flex-col gap-2 h-full p-1">
       {/* Top row: Call Stack + Web APIs */}
       <div className="grid grid-cols-2 gap-2 min-h-45">
         <CallStack />
